@@ -1,0 +1,1 @@
+{"name":"Local: Sort_It","url":"c:\\Users\\IT\\OneDrive\\Desktop\\Phitron\\C++ For Pritron\\Module3.5\\Sort_It.cpp","tests":[{"id":1763924265263,"input":"5\n2 4 6 1 3","output":"1 2 3 4 6\n6 4 3 2 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\IT\\OneDrive\\Desktop\\Phitron\\C++ For Pritron\\Module3.5\\Sort_It.cpp","group":"local","local":true}
